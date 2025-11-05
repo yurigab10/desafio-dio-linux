@@ -1,0 +1,29 @@
+# Desafio Linux - DIO
+
+Este repositório contém os arquivos do desafio proposto no curso de Linux da Digital Innovation One (DIO).
+
+## Conteúdo
+
+- Script com comandos básicos de Linux
+- Explicações e anotações sobre os comandos utilizados
+
+## Autor
+
+Yuri Ggabriel
+
+#!/bin/bash
+
+echo "Bem-vindo ao desafio Linux da DIO!"
+echo "Listando arquivos do diretório atual:"
+ls -l
+
+echo "Exibindo espaço em disco:"
+df -h
+
+echo "Exibindo uso de memória:"
+free -h
+
+
+
+*.log
+*.tmp
